@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #0c1a12; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #e8f0dc; }
+#wrap { max-width: 1280px; margin: 0 auto; padding: 12px; text-align: center; }
+#game { display: block; width: 100%; max-width: 1280px; height: auto; background: #122b1a; border: 2px solid #2c4d2a; border-radius: 6px; cursor: crosshair; }
+#hint { font-size: 13px; color: #9fb89a; margin: 8px 0 0; }
